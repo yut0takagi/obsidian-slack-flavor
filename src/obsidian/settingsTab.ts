@@ -140,7 +140,7 @@ export class SlackFlavorSettingTab extends PluginSettingTab {
       )
       .addComponent((el) =>
         new SecretComponent(this.app, el).setValue(w.secret).onChange(async (value) => {
-          w.secret = value;
+          w.secret = value ?? "";
           await plugin.saveSettings();
         }),
       )
