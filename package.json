@@ -26,10 +26,10 @@
     "check": "tsc --noEmit -p . && vitest run && node esbuild.config.mjs production && node scripts/check-bundle.mjs"
   },
   "devDependencies": {
-    "@codemirror/language": "^6.12.4",
+    "@codemirror/language": "^6.13.1",
     "@codemirror/state": "^6.5.0",
-    "@codemirror/view": "^6.38.6",
-    "@types/node": "^26.6.3",
+    "@codemirror/view": "^6.44.3",
+    "@types/node": "^26.6.12",
     "emoji-datasource": "^16.0.0",
     "esbuild": "^0.28.2",
     "happy-dom": "^21.0.4",
